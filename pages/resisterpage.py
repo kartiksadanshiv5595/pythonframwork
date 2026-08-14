@@ -16,5 +16,6 @@ class Registerpage:
         self.driver.find_element(*self.EMAIL).send_keys(email)
         
     def click_button(self):
-        self.driver.find_element(*self.SUBMIT_BTN).click();        
+        self.driver.find_element(*self.SUBMIT_BTN).click();  
+        print("registartion done...")      
     

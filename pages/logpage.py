@@ -21,6 +21,7 @@ class loginpage:
 
     def click_login(self):
         self.driver.find_element(*self.LOGIN_BTN).click()
+        print("login done....")
 
                 
 
